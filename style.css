@@ -1,0 +1,5 @@
+li a:hover{
+    background-color: black;
+    color: wheat !important;
+    border-radius: 30px;
+}
